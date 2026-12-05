@@ -1,16 +1,41 @@
-# React + Vite
+# Student Database CRUD Operations
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About
+This project demonstrates basic CRUD operations using MongoDB Atlas and Node.js.
 
-Currently, two official plugins are available:
+## Technologies Used
+- Node.js
+- MongoDB Atlas
+- Mongoose
+- JavaScript
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Database Details
+- Database: studentDB
+- Collection: students
 
-## React Compiler
+## Student Details
+- Name
+- Age
+- Course
+- Status
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## CRUD Operations
+- **Create:** Add a new student.
+- **Read:** Display all student records.
+- **Update:** Update student details.
+- **Delete:** Delete a student record.
 
-## Expanding the ESLint configuration
+## How to Run
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository.
+2. Install dependencies:
+
+   `npm install`
+
+3. Add your MongoDB connection string in the `.env` file.
+4. Run the project:
+
+   `node server.js`
+
+## Conclusion
+Successfully implemented basic MongoDB CRUD operations to manage student records.
